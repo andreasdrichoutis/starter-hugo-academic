@@ -1,141 +1,144 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: 'Fifty-five Crowd-Sourced Designs Assessing Carbon Pricing Support in the U.S.'
+title: 'Fifty-five crowdsourced designs assessing carbon pricing support in the USA'
 subtitle: ''
 summary: ''
 authors:
+- Armando Holzknecht
 - Rene Schwaiger
-- Irene Mussio
-- Kanchan Mukherjee
-- Kyle Fiore Law
-- Yefim Roth
-- Julien Picard
-- Petra Nieken
-- Iris Vilares
-- Tao Jin
-- Romain Cadario
-- Jens Rommel
-- Jesus Barreiro-Hurle
-- Christophe Lembregts
+- Esther Blanco
+- Jürgen Huber
+- Michael Kirchler
 - Anna Lou Abatayo
-- Andries Richter
-- Michael Schulte-Mecklenbeck
-- Oliver Musshoff
-- Vivek Vivek
-- Raghabendra KC
-- Doron Cohen
-- Sarah Necker
-- Amélie Gourdon-Kanhukamwe
-- Shuzhen Li
-- Friederike Mengel
-- Yilong Xu
-- Umit Saglam
-- Junhao Vincent Yu
+- Magdalena Adamus
+- Lior Bakalo
+- Jesus Barreiro-Hurle
+- Burcak Bas
+- Piero Basaglia
+- Oindrila Bhattacharya
+- Ülkü Bıçakçı
+- Hayley Blunden
+- Michelle Blunt
+- Sandra Bohmann
+- Pablo Brañas-Garza
 - Georgia Buckle
-- William Fawson
+- Lilith Burgstaller
+- Romain Cadario
+- Juana Castro Santa
+- Fadong Chen
+- Doron Cohen
 - Elif E. Demiral
-- Blunden Hayley
-- Matthew J. Walker
-- Stylianos Syropoulos
-- Arjun Mitra
-- Nisheeth Srivastava
-- Diego Marino Fages
-- Christoph Huber
-- Tobias König
-- Ilana Mermelstein
-- Geraldine Holenweger
-- Todd Kaplan
-- Laura Moritz
-- Marco Palma
 - admin
+- Christoph Drobner
+- Moritz A. Drupp
+- Charles Ebert
+- Hande Erkut
+- Filippos Exadaktylos
+- Valeria Fanghella
+- William Fawson
+- Lars Felder
+- Hanna Fuhrmann-Riebel
+- Sebastian J. Goerg
+- Paul Matthias Gorny
+- Raphael Gottweis
+- Amélie Gourdon-Kanhukamwe
+- Manuel Grieder
+- Sven Gruener
+- Peter Haan
+- Hooman Habibnia
+- Sebastian Hafenbrädl
+- Emeric Henry
+- Atar Herziger
+- Geraldine Holenweger
+- Christoph Huber
+- Nicolas Jacquemet
+- Tao Jin
+- Fabian Kalleitner
+- Todd R. Kaplan
+- Matthias Kasper
+- Austėja Kažemekaitytė
+- Raghabendra Pratap KC
+- Tobias König
+- Cankut Kuzlukluoglu
+- Kyle Fiore Law
+- Christophe Lembregts
+- Shuzhen Li
+- Kristian López Vargas
+- Wolfgang Luhan
+- Vincent Mak
+- Aitor Marcos
+- Diego Marino Fages
+- Patrick Maus
+- Friederike Mengel
+- Ilana Mermelstein
+- Arjun Mitra
+- Andras Molnar
+- Laura Moritz
+- Kanchan Mukherjee
+- Oliver Musshoff
+- Irene Mussio
+- Sarah Necker
+- Petra Nieken
+- Laila Elina Nockur
+- Marina C. Orifici
+- Marco Palma
+- Navya Pandit
+- Tyler Parker-Rollins
+- Julien Picard
+- Ori Plonsky
+- Giulia Priolo
+- Julian Quandt
+- Zahra Rahmani Azad
+- Rastislav Rehák
+- Andries Richter
+- Anette Rohmann
+- Jens Rommel
+- Yefim Roth
+- Umit Saglam
+- Melania Salazar-Ordoñez
+- Renke Schmacker
+- Jan Schmitz
+- Claudia R. Schneider
+- Michael Schulte-Mecklenbeck
+- Garima Sharma
+- Christoph Siemroth
+- Nisheeth Srivastava
+- Jakub Šrol
+- Ivo Steimanis
+- Stylianos Syropoulos
+- Iris Vilares
+- Vivek
+- Tobias Vorlaufer
+- Matthew Walker
 - Francisco Wang
 - Elke Weidenholzer
-- Christoph Siemroth
-- Moritz Drupp
-- Chen Fadong
-- Charles Ebert
-- Sebastian Hafenbrädl
-- Burcak Bas
-- Nicolas Jacquemet
-- Emeric Henry
-- Kristian López Vargas
-- Ori Plonsky
-- Hanna Fuhrmann-Riebel
-- Christoph Drobner
-- Wolfgang Luhan
-- Xian Zhao
-- Tyler Parker-Rollins
-- Zahra Rahmani Azad
-- Lars Felder
-- Garima Sharma
-- Vincent Mak
-- Lior Bakalo
-- Marina C. Orifici
-- Sebastian J. Goerg
-- Piero Basaglia
-- Anette Rohmann
-- Rastislav Rehák
-- Jakub Šrol
-- Cankut Kuzlukluoglu
-- Sven Grüner
-- Navya Pandit
-- Giulia Priolo
-- Austėja Kažemekaitytė
-- Valeria Fanghella
-- Claudia R. Schneider
-- Fabian Kalleitner
-- Michelle Blunt
-- Hande Erkut
-- Yin Han
-- Ülkü Bicakci
-- Tobias Vorlaufer
-- Ivo Steimanis
-- Renke Schmacker
 - Simon Weidenholzer
-- Paul M. Gorny
-- Oindrila Bhattacharya
-- Matthias Kasper
-- Lilith Burgstaller
-- Andras Molnar
-- Raphael Gottweis
-- Sandra Bohmann
-- Jan Schmitz
-- Peter Haan
-- Melania Salazar-Ordóñez
-- Julian Quandt
-- Hooman Habibnia
-- Manuel Grieder
-- Magdalena Adamus
-- Pablo Branas-Garza
-- Atar Herziger
-- Laila Nockur
-- Juana Castro-Santa
-- Filippos Exadaktylos
-- Aitor Marcos
+- Yilong Xu
+- Han Yin
+- Junhao Vincent Yu
+- Xian Zhao
 
 compact_authors: true
-compact_authors_text: 'Rene Schwaiger, Irene Mussio, Kanchan Mukherjee, …, Marco A. Palma, <span class="author-highlighted">Andreas Drichoutis</span>, …, Aitor Marcos'
+compact_authors_text: 'Armando Holzknecht, Rene Schwaiger, Esther Blanco, …, <span class="author-highlighted">Andreas Drichoutis</span>, …, Xian Zhao'
 
 tags: []
 categories: []
-date: '2026'
-lastmod: 2026-09-30T20:50:56+03:00
+date: '2026-11-25'
+lastmod: '2026-11-25'
 featured: false
 draft: false
 
 links:
 - name: Get PDF
-  url: "https://www.nature.com/nathumbehav/research-articles"
-#- name: Data and Codes
-#  url:
-#- name: Pre-registration
-#  url:
+  url: "https://www.nature.com/articles/s41562-026-02629-8"
+- name: Data, codes and pre-registration
+  url: "https://osf.io/ujvdn"
 #- name: Slides
 #  url:
-#- name: LinkedIn post
-#  url:
-#  target: "_blank"
+- name: LinkedIn post
+  url: "https://lnkd.in/p/dHij-eTG"
+  target: "_blank"
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -149,12 +152,12 @@ image:
 # Associate this post with one or more of your projects.
 projects: []
 
-publishDate: '2026-09-30T17:50:55.237264Z'
+publishDate: '2026-11-25'
 
 publication_types:
 - '2'
 
 abstract: ''
 
-publication: '**Nature Human Behaviour** (forthcoming)'
+publication: '**Nature Human Behaviour**'
 ---
