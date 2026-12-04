@@ -3,25 +3,25 @@
 
 title: 'Incentives and payment mechanisms in preference elicitation'
 subtitle: ''
-summary: ''
+summary: 'In two experiments with over 3,000 participants, we compared payment rules in the Becker–DeGroot–Marschak mechanism and second-price auctions. We found no detectable effect of the payment rule or payment certainty on bidding errors. The induced value and the range of possible prices mattered for bidding accuracy, and bidding errors were less frequent in the second-price auction.'
 authors:
 - admin
 - Marco A. Palma
-- Paul Feldman
+- Paul J. Feldman
 tags: []
 categories: []
-date: '2026'
-lastmod: 2026-01-01T22:50:56+02:00
+date: '2026-03-23'
+lastmod: '2026-12-04'
 featured: false
 draft: false
 links: 
 - name: Get PDF
-  url: https://dx.doi.org/10.1017/eec.2026.10042
+  url: https://doi.org/10.1017/eec.2026.10042
 - name: Data and Codes
   url: https://doi.org/10.17605/OSF.IO/2QPNW
 - name: Pre-registration
   url: https://doi.org/10.1257/rct.9687-5.0
-- name: Slides
+- name: Slides (earlier working-paper version)
   url: "incentives.pdf"
 - name: Listen to Podcast
   url: "Why_people_misprice_their_own_money.m4a"
@@ -43,9 +43,9 @@ image:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
-publishDate: '2026-01-01T20:50:55.237264Z'
+publishDate: '2026-03-23'
 publication_types: 
 - '2'
-abstract: 'Previous literature analyzing the effects of incentive compatibility of experimental payment mechanisms is dominated by theory. With overwhelming evidence of theory violations in a multiplicity of domains, we fill this gap by empirically exploring the effects of different payment mechanisms in induced preference elicitation using a large sample of over 3800 participants across three experiments. In Experiment 1, we collected responses for offer prices to sell a card like in Cason and Plott (2014), systematically varying on a between-subjects basis the way subjects received payments over repeated rounds, by either paying for all decisions (and various modifications) or just one, as well as making the payments certain, probabilistic or purely hypothetical. While we find that the magnitude of the induced value and the range of the prices used to draw a random price significantly affect misbidding behavior, neither the payment mechanism nor the certainty of payment affected misbidding. In Experiment 2, we replaced the BDM mechanism with a second price auction and found similar results, albeit less misbidding rates. In Experiment 3, we examine the effect of payment mechanisms on choice under risk and find portfolio effects (i.e., paying all rounds) when the lottery pairs do not involve options with certainty. Overall, our empirical exercise shows that payment mechanism design considerations should place more weight on the choice architecture rather than on incentive compatibility.'
-publication: '**Experimental Economics** (forthcoming)'
+abstract: 'In two experiments with over 3,000 participants, we compared payment rules in the Becker–DeGroot–Marschak mechanism and second-price auctions. We found no detectable effect of the payment rule or payment certainty on bidding errors. The induced value and the range of possible prices mattered for bidding accuracy, and bidding errors were less frequent in the second-price auction.'
+publication: '**Experimental Economics**, 1–17. Published online March 23, 2026'
 ---
