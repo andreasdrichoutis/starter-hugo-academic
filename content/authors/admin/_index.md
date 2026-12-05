@@ -46,9 +46,6 @@ social:
 - icon: envelope
   icon_pack: fas
   link: '/#contact'
-- icon: twitter
-  icon_pack: fab
-  link: https://twitter.com/adrihout
 - icon: google-scholar # graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
   icon_pack: ai #fas
   link: https://scholar.google.gr/citations?user=cpm9YSMAAAAJ&hl=en

@@ -73,7 +73,8 @@
   #navbar-main.navbar-expand-wide {
     flex-flow: row nowrap;
     justify-content: flex-start;
-    > .container-xl { flex-wrap: nowrap; }
+    > .container-xl { flex-wrap: nowrap; justify-content: center; }
+    .nav-icons { margin-left: 0.65rem !important; }
     .navbar-nav { flex-direction: row; }
     .navbar-nav .dropdown-menu { position: absolute; }
     .navbar-collapse { display: flex !important; flex-basis: auto; }
