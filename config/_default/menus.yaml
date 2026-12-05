@@ -45,6 +45,8 @@ main:
     
   - name: CV
     url: uploads/resume.pdf
+    params:
+      new_tab: true
     weight: 60
 
   - name: Experiments in Athens

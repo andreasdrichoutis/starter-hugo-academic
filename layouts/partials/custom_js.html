@@ -1,0 +1,4 @@
+{{ if or .IsHome (eq .Type "widget_page") }}
+  {{ $navigation := resources.Get "js/section-navigation.js" | minify | fingerprint }}
+  <script src="{{ $navigation.RelPermalink }}" integrity="{{ $navigation.Data.Integrity }}"></script>
+{{ end }}

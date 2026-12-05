@@ -14,7 +14,7 @@ lastmod: 2026-09-01T22:50:56+02:00
 featured: false
 draft: false
 links: 
-- name: Get PDF
+- name: Journal website
   url: "https://www.nature.com/nclimate/volumes"
 - name: Data and Codes
   url: "https://doi.org/10.5281/zenodo.22233795"

@@ -1,0 +1,21 @@
+{{/* cite.bib is the source for journal locators and the visitor's Cite download. */}}
+{{- $metadata := dict -}}
+{{- $fields := slice "year" -}}
+{{- if in (.Params.publication_types | default slice) "2" -}}
+  {{- $fields = slice "journal" "year" "volume" "number" "issue" "pages" "eid" "doi" "pubstate" "date" "note" -}}
+{{- end -}}
+  {{- with .Resources.GetMatch "cite.bib" -}}
+    {{- $bibtex := .Content -}}
+    {{/* Scalar citation fields may use braces, quotes, or bare numeric values. */}}
+    {{- range $field := $fields -}}
+      {{- $pattern := printf `(?mi)^\s*%s\s*=\s*(\{(?:[^{}]|\{[^{}]*\})*\}|"[^"\r\n]*"|[0-9]+)` $field -}}
+      {{- with findRE $pattern $bibtex 1 -}}
+        {{- $value := index . 0 | replaceRE `(?s)^\s*\w+\s*=\s*` "" | replaceRE `^\s+|\s+$` "" -}}
+        {{- $value = $value | replaceRE `^[{"]|[}"]$` "" | replaceRE `^\s+|\s+$` "" -}}
+        {{- if and $value (or (eq $field "pubstate") (not (in (slice "n/a" "(forthcoming)" "forthcoming") (lower $value)))) -}}
+          {{- $metadata = merge $metadata (dict $field $value) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- return $metadata -}}

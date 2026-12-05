@@ -27,3 +27,63 @@
   line-height: 1.55;
   font-size: 0.9rem;
 }
+// Keep the full menu wording together and use the available header width.
+#navbar-main {
+  .container-xl { max-width: none; }
+  .main-menu-item .nav-link { white-space: nowrap; }
+}
+
+@media (min-width: 1300px) {
+  #navbar-main {
+    .main-menu-item { flex-grow: 0; }
+    .main-menu-item .navbar-nav { flex-shrink: 0; }
+    .main-menu-item .nav-link { padding-right: 0.35rem; padding-left: 0.35rem; }
+    .navbar-brand { margin-right: 0.65rem; }
+  }
+}
+
+// Match the theme's mobile header to the menu's later expansion breakpoint.
+@media (min-width: 992px) and (max-width: 1299.98px) {
+  #navbar-main {
+    height: 50px;
+    .navbar-brand-mobile-wrapper { position: absolute; left: 0; right: 0; }
+    .navbar-brand { margin: 0 auto; }
+    .navbar-brand img { max-height: 40px; }
+    .main-menu-item {
+      z-index: 1031 !important;
+      position: absolute;
+      left: 0;
+      top: 50px;
+      width: 100%;
+      background-color: $sta-menu-primary;
+      text-align: left !important;
+      padding-left: 0;
+    }
+    .main-menu-item .nav-item { padding: 10px 15px !important; }
+    .main-menu-item .nav-link { padding: 5px 15px !important; }
+  }
+  .dark #navbar-main .main-menu-item { background-color: $sta-dark-menu-primary; }
+}
+
+@media (max-width: 1299.98px) {
+  #navbar-content { max-height: calc(100vh - 50px); overflow-y: auto; }
+}
+// A site-specific breakpoint leaves room for the name, all nine labels and icons.
+@media (min-width: 1300px) {
+  #navbar-main.navbar-expand-wide {
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    > .container-xl { flex-wrap: nowrap; }
+    .navbar-nav { flex-direction: row; }
+    .navbar-nav .dropdown-menu { position: absolute; }
+    .navbar-collapse { display: flex !important; flex-basis: auto; }
+    .navbar-toggler, .navbar-mobile-only { display: none; }
+    .navbar-desktop-only { display: inline-flex; }
+  }
+}
+@media (max-width: 1299.98px) {
+  #navbar-main {
+    .navbar-desktop-only { display: none; }
+    .navbar-mobile-only { display: inline-flex; }
+  }
+}

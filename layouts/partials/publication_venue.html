@@ -1,0 +1,17 @@
+{{- $metadata := partial "functions/publication_metadata" .page -}}
+{{- with $metadata.journal -}}
+  {{- $journal := . | replaceRE `\s*\(forthcoming\)` "" | replaceRE `\\&` "&" -}}
+  <span class="publication-citation">{{ if $.bold }}<strong>{{ $journal }}</strong>{{ else }}<em>{{ $journal }}</em>{{ end }}
+  {{- with $metadata.volume -}}, {{ . }}{{ with (or $metadata.number $metadata.issue) }}({{ . }}){{ end }}{{ end -}}
+  {{- if $metadata.eid -}}, Article {{ $metadata.eid }}
+  {{- else -}}{{ with $metadata.pages }}, {{ . | replaceRE `--+|-` "–" }}{{ end }}{{ end -}}.
+  {{- if eq $metadata.pubstate "forthcoming" }} Forthcoming.
+  {{- else if $metadata.date }} Published online {{ time.Format "January 2, 2006" $metadata.date }}.
+  {{- end -}}
+  {{- with $metadata.doi -}}
+    {{- $doi := . | replaceRE `(?i)^https?://(?:dx\.)?doi\.org/` "" -}}
+    {{- printf " " | safeHTML -}}<a href="https://doi.org/{{ $doi }}" target="_blank" rel="noopener">https://doi.org/{{ $doi }}</a>
+  {{- end -}}</span>
+{{- else -}}
+  {{- with .page.Params.publication }}{{ . | markdownify }}{{ end -}}
+{{- end -}}

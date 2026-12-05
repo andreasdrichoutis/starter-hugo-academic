@@ -6,7 +6,7 @@ title: 'Examining Projection Bias in Experimental Auctions: The Role of Hunger a
 subtitle: ''
 summary: ''
 authors:
-- Briz Teresa
+- Teresa Briz
 - admin
 - Lisa House
 tags: []

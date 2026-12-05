@@ -16,7 +16,7 @@ date: '2026-11-06'
 featured: false
 draft: false
 links: 
-- name: Get PDF
+- name: Journal website
   url: https://link.springer.com/journal/11238
 - name: Data and Codes
   url: ""
