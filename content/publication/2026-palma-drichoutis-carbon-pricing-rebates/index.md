@@ -14,8 +14,8 @@ lastmod: 2026-09-01T22:50:56+02:00
 featured: false
 draft: false
 links: 
-- name: Journal website
-  url: "https://www.nature.com/nclimate/volumes"
+- name: Get PDF
+  url: "https://www.nature.com/articles/s41558-026-02811-w"
 - name: Data and Codes
   url: "https://doi.org/10.5281/zenodo.22233795"
 - name: Pre-registration (Wave 1)
